@@ -1,0 +1,127 @@
+# ================================
+# Общие игнорируемые шаблоны
+# ================================
+
+# Файлы с "secret" в любом регистре (включая раздельные написания)
+*[Ss][Ee][Cc][Rr][Ee][Tt]*
+*secret*
+*SECRET*
+*[Ss]ecret*
+*[sS]ecret*
+
+# ================================
+# Android Studio
+# ================================
+*.iml
+.gradle
+.idea/
+.DS_Store
+
+# Исключаем всё содержимое .idea кроме настроек кодстайла
+.idea/*
+!.idea/codeStyles/
+!.idea/codeStyleSettings.xml
+!.idea/.name
+
+# Специфичные файлы .idea для игнорирования
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/gradle.xml
+.idea/misc.xml
+.idea/runConfigurations/
+.idea/shelf/
+.idea/.gitignore
+
+# ================================
+# Android
+# ================================
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Файлы сборки
+*.apk
+*.ap_
+*.aab
+*.aar
+*.jar
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+gradle.properties
+
+# Результаты сборки
+**/build/
+**/production/
+**/intermediates/
+**/generated/
+**/outputs/
+
+# ================================
+# Firebase и конфигурационные файлы
+# ================================
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+firebase_app_id_file.json
+firebase_crashlytics.properties
+
+# Ключи и сертификаты
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+
+# Конфигурационные файлы с чувствительными данными
+**/*.env*
+**/*config*.properties
+**/credentials*.json
+**/api-keys*.xml
+**/secrets*.xml
+**/keys*.xml
+
+# ================================
+# Системные файлы
+# ================================
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Thumbs.db
+Thumbs.db
+
+# ================================
+# Специфичные для проекта
+# ================================
+/app/src/main/java/com/shurik/historymoment/SecretFile.kt
+
+# Временные файлы Android
+**/androidManifest.xml
+**/proguard-rules.pro
+**/lint.xml
+
+# ================================
+# Kotlin/Java
+# ================================
+*.class
+*.kotlin_module
+
+# Логи и дампы
+hs_err_pid*
+*.hprof
+*.log
